@@ -1,0 +1,27 @@
+# Deploy to Streamlit Cloud - STEP BY STEP
+
+## Step 1: Create Free GitHub Account
+- Go to: https://github.com/signup
+- Enter your email, password, username
+- Complete verification
+
+## Step 2: Send Me Your GitHub Username
+- After creating account, tell me your username
+- I'll invite you to the repo
+
+## Step 3: I'll Give You the Link
+- I'll deploy the app
+- You just open the link!
+
+---
+
+## What Happens After Deploy:
+- You get a link like: https://dental-lead-agent.streamlit.app
+- Open it in browser
+- Add your API keys in the app
+- Done! 🎉
+
+---
+
+## Need Help?
+Just tell me your GitHub username and I'll handle the rest!

@@ -1,0 +1,15 @@
+2026-05-11 13:12:01,472 - INFO - ==================================================
+2026-05-11 13:12:01,472 - INFO - Dental Lead Gen Agent - Production Check
+2026-05-11 13:12:01,472 - INFO - ==================================================
+2026-05-11 13:12:02,821 - ERROR - Missing dependencies: beautifulsoup4, python-dotenv
+2026-05-11 13:12:02,821 - INFO - Run: pip install -r requirements.txt
+2026-05-11 13:12:12,014 - INFO - ==================================================
+2026-05-11 13:12:12,014 - INFO - Dental Lead Gen Agent - Production Check
+2026-05-11 13:12:12,014 - INFO - ==================================================
+2026-05-11 13:12:13,393 - INFO - All dependencies available
+2026-05-11 13:12:13,395 - WARNING - Environment warnings:
+2026-05-11 13:12:13,395 - WARNING -   - GMAIL_USER is not set - cannot send emails
+2026-05-11 13:12:13,395 - WARNING -   - GMAIL_APP_PASSWORD is not set - cannot send emails
+2026-05-11 13:12:13,395 - INFO - Environment validation passed
+2026-05-11 13:12:13,395 - INFO - System ready!
+2026-05-11 13:12:13,395 - INFO - Run: python -m streamlit run app.py
